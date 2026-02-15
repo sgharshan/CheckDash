@@ -58,4 +58,4 @@ CheckDash is an Android application designed to streamline shop management tasks
 
 ## License
 
-[License Name] - see the LICENSE file for details.
+[sgharshan] - see the LICENSE file for details.
